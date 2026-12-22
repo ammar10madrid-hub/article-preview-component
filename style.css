@@ -167,3 +167,6 @@ body {
         display: none;
     }
 }
+@media (prefers-reduced-motion: reduce) {
+    .share-panel a img {transition: none;}
+}
